@@ -2,3 +2,6 @@ base line
 login feature
 hotfix on master
 
+bad change
+half done work
+auth feature work
